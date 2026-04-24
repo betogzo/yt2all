@@ -1,0 +1,45 @@
+## .NET / C# — common build & tooling noise
+bin/
+obj/
+out/
+[Bb]uild/
+[Ll]og/
+[Ll]ogs/
+publish/
+*.PublishSettings
+*.pubxml.user
+
+# Visual Studio / VS Code
+.vs/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.rsuser
+
+# Rider
+.idea/
+*.sln.iml
+
+# NuGet
+*.nupkg
+*.snupkg
+**/packages/*
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Test / coverage
+TestResults/
+[Tt]emp/
+*.coverage
+*.coveragexml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local developer doc (Portuguese technical notes)
+README-DEV.md
